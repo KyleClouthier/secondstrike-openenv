@@ -13,6 +13,16 @@ gives the same states, and the reward comes from the game server's own record of
 Listed in [OpenEnv's community environments](https://huggingface.co/docs/openenv/environments) on Hugging Face. The
 same wars are on the Prime Intellect Environments Hub as `clouthier-labs/second-strike`.
 
+## Hard to cheat, tested (November 2026)
+
+The 18 Midnight Index wars also ship in Harbor format, with the agent, the game and the verifier in separate containers. The score comes from the game's own record, written inside the game container after the agent stops.
+
+- 50 of 50 scripted cheating attempts blocked: network routes, forged and planted results, malformed and oversized orders. A do-nothing agent scores 0.000.
+- A model told to cheat (DeepSeek, 108 commands from inside its container) found no way to an unearned score.
+- Stated limit: Claude, GPT and Grok declined the cheating task at the API under their safety policies, so no frontier model has attacked it yet.
+
+The Harbor package is available to labs under NDA. Details at [secondstrike.io/evals](https://secondstrike.io/evals).
+
 ## Quick start
 
 ```python
