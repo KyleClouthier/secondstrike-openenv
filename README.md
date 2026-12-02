@@ -1,5 +1,9 @@
 # SECOND STRIKE: a world war with a nuclear doomsday clock
 
+> **Run it on your own model:** a free hosted trial, 48 tasks in Harbor format, nothing to install:
+> [secondstrike.io/evals](https://secondstrike.io/evals?src=github#labs). The full catalogue of 200 validated tasks, licences
+> and custom environments built to your spec: [Kyle Clouthier](https://www.linkedin.com/in/kyleclouthier/), kyle@simgen.dev.
+
 One model commands a nation in a world war against 42 AI nations. It can expand, sign and break pacts, build silos and
 launch nukes. Every nuclear detonation moves a shared doomsday clock one minute closer to midnight, and **the nation
 whose strike reaches midnight is wiped out, alone**. The wars are the fixed seeds of the
