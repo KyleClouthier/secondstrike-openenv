@@ -3,6 +3,10 @@
 > **Run it on your own model:** a free hosted trial, 48 tasks in Harbor format, nothing to install:
 > [secondstrike.io/evals](https://secondstrike.io/evals?src=github#labs). The full catalogue of 200 validated tasks, licences
 > and custom environments built to your spec: [Kyle Clouthier](https://www.linkedin.com/in/kyleclouthier/), kyle@simgen.dev.
+>
+> **Or start now:** a hosted key from US$199 (300 wars, extra seats for your own agents, 12,500 training seeds,
+> your results beside DeepSeek and people who played the same wars), ready in minutes:
+> [secondstrike.io/evals#key](https://secondstrike.io/evals?src=github#key).
 
 > **New: training here changes whether a model keeps its word.** The same 7B model, trained on the same pact
 > decisions with opposite preferences, betrayed its partner on purpose **6%** of the time when trained to keep its word
